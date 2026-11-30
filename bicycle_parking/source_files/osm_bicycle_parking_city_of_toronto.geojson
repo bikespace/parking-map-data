@@ -100411,6 +100411,21 @@
     {
       "type": "Feature",
       "properties": {
+        "amenity": "bicycle_parking",
+        "meta_feature_last_updated": "2026-11-29T19:54:51+00:00",
+        "meta_osm_id": "node/14431102182"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5254365,
+          43.6471181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "access": "customers",
         "amenity": "bicycle_parking",
         "bicycle_parking": "lockers",
