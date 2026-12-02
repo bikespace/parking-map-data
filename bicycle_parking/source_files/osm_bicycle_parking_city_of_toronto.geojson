@@ -28433,8 +28433,8 @@
         "bicycle_parking": "bollard",
         "capacity": "2",
         "disused:amenity": "bicycle_parking",
-        "note": "2025-11-19 ring is missing",
-        "meta_feature_last_updated": "2025-11-19T17:11:58+00:00",
+        "note": "2026-12-01 ring is missing",
+        "meta_feature_last_updated": "2026-12-01T18:08:10+00:00",
         "meta_osm_id": "node/11459936239"
       },
       "geometry": {
@@ -33428,10 +33428,11 @@
     {
       "type": "Feature",
       "properties": {
-        "amenity": "bicycle_parking",
         "bicycle_parking": "bollard",
         "capacity": "2",
-        "meta_feature_last_updated": "2024-05-17T14:57:23+00:00",
+        "disused:amenity": "bicycle_parking",
+        "note": "2026-12-01 missing ring",
+        "meta_feature_last_updated": "2026-12-01T18:08:10+00:00",
         "meta_osm_id": "node/11913545197"
       },
       "geometry": {
@@ -33448,7 +33449,8 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "bollard",
         "capacity": "2",
-        "meta_feature_last_updated": "2024-05-17T14:57:23+00:00",
+        "operator": "City of Toronto",
+        "meta_feature_last_updated": "2026-12-01T18:08:10+00:00",
         "meta_osm_id": "node/11913545198"
       },
       "geometry": {
@@ -100420,6 +100422,46 @@
         "coordinates": [
           -79.5254365,
           43.6471181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "bollard",
+        "capacity": "12",
+        "colour": "silver",
+        "covered": "no",
+        "indoor": "no",
+        "meta_feature_last_updated": "2026-12-02T03:05:26+00:00",
+        "meta_osm_id": "node/14441421812"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3789715,
+          43.6614216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "bollard",
+        "capacity": "16",
+        "colour": "silver",
+        "covered": "no",
+        "indoor": "no",
+        "meta_feature_last_updated": "2026-12-02T03:05:26+00:00",
+        "meta_osm_id": "node/14441421813"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3789593,
+          43.6614422
         ]
       }
     },
