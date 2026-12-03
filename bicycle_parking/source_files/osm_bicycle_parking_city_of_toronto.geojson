@@ -94964,16 +94964,21 @@
     {
       "type": "Feature",
       "properties": {
+        "access": "yes",
         "amenity": "bicycle_parking",
-        "capacity": "8",
-        "meta_feature_last_updated": "2026-06-01T17:58:41+00:00",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "fee": "no",
+        "quantity": "3",
+        "meta_feature_last_updated": "2026-12-02T13:23:51+00:00",
         "meta_osm_id": "node/13902325665"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.3009775,
-          43.8112733
+          -79.3010268,
+          43.8112833
         ]
       }
     },
@@ -100462,6 +100467,132 @@
         "coordinates": [
           -79.3789593,
           43.6614422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "fee": "no",
+        "quantity": "3",
+        "meta_feature_last_updated": "2026-12-02T13:23:51+00:00",
+        "meta_osm_id": "node/14442694799"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.300899,
+          43.8111698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "covered": "no",
+        "description": "Sculptural bicycle stands in the shape of a plant",
+        "fee": "no",
+        "operator": "City of Toronto",
+        "operator:type": "government",
+        "quantity": "2",
+        "ref:open.toronto.ca": "no",
+        "meta_feature_last_updated": "2026-12-02T13:23:51+00:00",
+        "meta_osm_id": "node/14442694800"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.301391,
+          43.8105606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "bollard",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "no",
+        "meta_feature_last_updated": "2026-12-02T17:38:14+00:00",
+        "meta_osm_id": "node/14443425853"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5052902,
+          43.6258658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "bollard",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "no",
+        "meta_feature_last_updated": "2026-12-02T17:38:14+00:00",
+        "meta_osm_id": "node/14443425854"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5052594,
+          43.625873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "bollard",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "no",
+        "meta_feature_last_updated": "2026-12-02T17:38:14+00:00",
+        "meta_osm_id": "node/14443425855"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5054584,
+          43.625826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "bollard",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "no",
+        "meta_feature_last_updated": "2026-12-02T17:38:14+00:00",
+        "meta_osm_id": "node/14443425856"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5054872,
+          43.625819
         ]
       }
     },
