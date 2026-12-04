@@ -15319,12 +15319,13 @@
         "amenity": "bicycle_parking",
         "bicycle_parking": "safe_loops",
         "capacity": "5",
+        "check_date": "2026-12-03",
         "covered": "no",
         "description": "stacker rack",
         "note": "No parking, Angled racks in hashed out area adjacent cycle track",
         "operator": "City of Toronto",
         "ref:open.toronto.ca": "no",
-        "meta_feature_last_updated": "2025-05-08T18:30:11+00:00",
+        "meta_feature_last_updated": "2026-12-03T23:54:05+00:00",
         "meta_osm_id": "node/7575289071"
       },
       "geometry": {
@@ -94948,22 +94949,6 @@
     {
       "type": "Feature",
       "properties": {
-        "amenity": "bicycle_parking",
-        "capacity": "6",
-        "meta_feature_last_updated": "2026-06-01T17:55:28+00:00",
-        "meta_osm_id": "node/13902303982"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.3008609,
-          43.8112103
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "access": "yes",
         "amenity": "bicycle_parking",
         "bicycle_parking": "stands",
@@ -100593,6 +100578,38 @@
         "coordinates": [
           -79.5054872,
           43.625819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "amenity": "bicycle_parking",
+        "meta_feature_last_updated": "2026-12-03T18:32:58+00:00",
+        "meta_osm_id": "node/14449204407"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4366831,
+          43.7140329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "floor",
+        "covered": "yes",
+        "meta_feature_last_updated": "2026-12-03T19:31:39+00:00",
+        "meta_osm_id": "node/14449305704"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35156,
+          43.7857302
         ]
       }
     },
