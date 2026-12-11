@@ -24927,7 +24927,7 @@
         "YEAR_BUILT": 1996,
         "YEAR_REGISTERED": 2019,
         "SITE_ADDRESS_y": "338 FALSTAFF AVE",
-        "LATITUDE": 43.720498199,
+        "LATITUDE": 43.7204981995,
         "LONGITUDE": -79.482860936,
         "ward_code": "05",
         "ward_name": "York South-Weston",
@@ -24955,7 +24955,7 @@
         "type": "Point",
         "coordinates": [
           -79.482860936,
-          43.720498199
+          43.7204981995
         ]
       }
     },
