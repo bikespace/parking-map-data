@@ -18780,17 +18780,20 @@
       "properties": {
         "access": "yes",
         "amenity": "bicycle_parking",
-        "bicycle_parking": "rack",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "colour": "silver",
         "covered": "no",
         "fee": "no",
-        "meta_feature_last_updated": "2021-10-05T19:56:43+00:00",
+        "indoor": "no",
+        "meta_feature_last_updated": "2026-12-13T19:56:01+00:00",
         "meta_osm_id": "node/9149947778"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.4670753,
-          43.6538974
+          -79.4670171,
+          43.6538287
         ]
       }
     },
@@ -100617,6 +100620,158 @@
         "coordinates": [
           -79.4025997,
           43.6483935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "colour": "silver",
+        "covered": "no",
+        "indoor": "no",
+        "meta_feature_last_updated": "2026-12-13T19:56:01+00:00",
+        "meta_osm_id": "node/14487596451"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4669888,
+          43.6537686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "colour": "silver",
+        "covered": "no",
+        "indoor": "no",
+        "operator": "City of Toronto",
+        "meta_feature_last_updated": "2026-12-13T20:11:56+00:00",
+        "meta_osm_id": "node/14487617727"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4523217,
+          43.6566359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "colour": "silver",
+        "covered": "no",
+        "indoor": "no",
+        "operator": "City of Toronto",
+        "meta_feature_last_updated": "2026-12-13T20:11:56+00:00",
+        "meta_osm_id": "node/14487617728"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4523245,
+          43.6565124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "colour": "silver",
+        "covered": "no",
+        "indoor": "no",
+        "operator": "City of Toronto",
+        "meta_feature_last_updated": "2026-12-13T20:11:56+00:00",
+        "meta_osm_id": "node/14487617729"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4523396,
+          43.6565701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "colour": "silver",
+        "covered": "no",
+        "indoor": "no",
+        "operator": "City of Toronto",
+        "meta_feature_last_updated": "2026-12-13T20:11:56+00:00",
+        "meta_osm_id": "node/14487617730"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4522824,
+          43.6565498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "colour": "silver",
+        "covered": "no",
+        "indoor": "no",
+        "operator": "City of Toronto",
+        "meta_feature_last_updated": "2026-12-13T20:11:56+00:00",
+        "meta_osm_id": "node/14487617731"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4522706,
+          43.6565221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "colour": "silver",
+        "covered": "no",
+        "indoor": "no",
+        "operator": "City of Toronto",
+        "meta_feature_last_updated": "2026-12-13T20:11:56+00:00",
+        "meta_osm_id": "node/14487617732"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4523071,
+          43.6566123
         ]
       }
     },
