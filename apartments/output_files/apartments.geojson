@@ -4080,8 +4080,8 @@
         "YEAR_BUILT": 1888,
         "YEAR_REGISTERED": 2023,
         "SITE_ADDRESS_y": "531-535 PARLIAMENT ST",
-        "LATITUDE": 43.665633289,
-        "LONGITUDE": -79.368248349,
+        "LATITUDE": 43.66578302915791,
+        "LONGITUDE": -79.3682910290859,
         "ward_code": "13",
         "ward_name": "Toronto Centre",
         "ward_full": "Toronto Centre (13)",
@@ -4107,8 +4107,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.368248349,
-          43.665633289
+          -79.3682910290859,
+          43.66578302915791
         ]
       }
     },
@@ -163325,8 +163325,8 @@
         "bike_parking_indoor": 0,
         "bike_parking_outdoor": 8,
         "SITE_ADDRESS_y": "10 TRACY ST",
-        "LATITUDE": 43.656602997,
-        "LONGITUDE": -79.362624673,
+        "LATITUDE": 43.656409165750055,
+        "LONGITUDE": -79.36264512105042,
         "ward_code": "13",
         "ward_name": "Toronto Centre",
         "ward_full": "Toronto Centre (13)",
@@ -163352,8 +163352,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.362624673,
-          43.656602997
+          -79.36264512105042,
+          43.656409165750055
         ]
       }
     },
