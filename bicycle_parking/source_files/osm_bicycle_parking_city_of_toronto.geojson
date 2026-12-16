@@ -104021,6 +104021,51 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "private",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "shed",
+        "building": "shed",
+        "covered": "yes",
+        "fee": "no",
+        "operator": "South Riverdale Community Health Center",
+        "meta_feature_last_updated": "2026-12-16T05:01:51+00:00",
+        "meta_osm_id": "way/1594789927"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -79.3394077,
+              43.66099
+            ],
+            [
+              -79.339369,
+              43.6609022
+            ],
+            [
+              -79.3393406,
+              43.6609088
+            ],
+            [
+              -79.3393793,
+              43.6609966
+            ],
+            [
+              -79.3393975,
+              43.6609924
+            ],
+            [
+              -79.3394077,
+              43.66099
+            ]
+          ]
+        ]
+      }
     }
   ]
 }
