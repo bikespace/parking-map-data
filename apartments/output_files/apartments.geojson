@@ -155870,8 +155870,9 @@
         "RSN": 5803406,
         "SITE_ADDRESS_x": "711  FINCH AVE W",
         "WARD": 6,
-        "LATITUDE": 43.7693585,
-        "LONGITUDE": -79.4615865,
+        "SITE_ADDRESS_y": "711 FINCH AVE W",
+        "LATITUDE": 43.76979216909312,
+        "LONGITUDE": -79.46157778735625,
         "ward_code": "06",
         "ward_name": "York Centre",
         "ward_full": "York Centre (06)",
@@ -155896,8 +155897,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.4615865,
-          43.7693585
+          -79.46157778735625,
+          43.76979216909312
         ]
       }
     },
