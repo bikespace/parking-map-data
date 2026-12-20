@@ -82,10 +82,13 @@ def mock_neighbourhoods_gdf():
     Fixture to provide a mock GeoDataFrame for neighbourhoods.
     """
     data = {
-        "AREA_SHORT_CODE": [101, 102],
+        "AREA_LONG_CODE": [101, 102],
         "AREA_NAME": ["Neighbourhood A", "Neighbourhood B"],
-        "CLASSIFICATION": ["Type 1", "Type 2"],
-        "CLASSIFICATION_CODE": [1, 2],
+        "CLASSIFICATION": [
+            "Not an NIA or Emerging Neighbourhood",
+            "Neighbourhood Improvement Area",
+        ],
+        "CLASSIFICATION_CODE": ["NA", "NIA"],
         "geometry": [
             Polygon([(0, 0), (1, 0), (1, 1), (0, 1)]),
             Polygon([(2, 2), (3, 2), (3, 3), (2, 3)]),
@@ -141,8 +144,11 @@ def test_get_neighbourhoods_gdf(
         "Neighbourhood A",
         "Neighbourhood B",
     ]
-    assert result_gdf["neighbourhood_classification"].tolist() == ["Type 1", "Type 2"]
-    assert result_gdf["neighbourhood_classification_code"].tolist() == [1, 2]
+    assert result_gdf["neighbourhood_classification"].tolist() == [
+        "Not an NIA or Emerging Neighbourhood",
+        "Neighbourhood Improvement Area",
+    ]
+    assert result_gdf["neighbourhood_classification_code"].tolist() == ["NA", "NIA"]
 
     # Assert file saving is handled correctly
     if optional_args:

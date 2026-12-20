@@ -515,16 +515,16 @@ def test_get_bike_parking_info(
 
     # Create processed mock for neighbourhoods
     neighbourhoods_data = {
-        "AREA_SHORT_CODE": [101],
+        "AREA_LONG_CODE": [101],
         "AREA_NAME": ["Neighbourhood A"],
-        "CLASSIFICATION": ["Type 1"],
-        "CLASSIFICATION_CODE": [1],
+        "CLASSIFICATION": ["Neighbourhood Improvement Area"],
+        "CLASSIFICATION_CODE": ["NA"],
         "geometry": [Polygon([(-80, 40), (-78, 40), (-78, 44), (-80, 44)])],
     }
     neighbourhoods_gdf = gpd.GeoDataFrame(neighbourhoods_data, crs="EPSG:4326")
     processed_neighbourhoods_gdf = neighbourhoods_gdf.rename(
         columns={
-            "AREA_SHORT_CODE": "neighbourhood_number",
+            "AREA_LONG_CODE": "neighbourhood_number",
             "AREA_NAME": "neighbourhood_name",
             "CLASSIFICATION": "neighbourhood_classification",
             "CLASSIFICATION_CODE": "neighbourhood_classification_code",
