@@ -160049,7 +160049,7 @@
         "YEAR_OF_REPLACEMENT": 1997,
         "YEAR_REGISTERED": 2017,
         "SITE_ADDRESS_y": "31 GILDER DR",
-        "LATITUDE": 43.7362550935,
+        "LATITUDE": 43.736255093,
         "LONGITUDE": -79.256313276,
         "ward_code": "21",
         "ward_name": "Scarborough Centre",
@@ -160077,7 +160077,7 @@
         "type": "Point",
         "coordinates": [
           -79.256313276,
-          43.7362550935
+          43.736255093
         ]
       }
     },
