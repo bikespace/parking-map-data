@@ -15,27 +15,36 @@ def get_wards_gdf(
 ) -> gpd.GeoDataFrame:
     """Retrieves, simplifies, and saves data from the City Wards dataset from open.toronto.ca"""
 
-    wards = request_tod_gdf(
+    response = request_tod_gdf(
         dataset_name="city-wards",
         resource_id="737b29e0-8329-4260-b6af-21555ab24f28",
     )
+    gdf = response["gdf"]
+
+    # confirm expected columns and data types
+    schema = pa.GeoDataFrameSchema(
+        {
+            "AREA_SHORT_CODE": pa.Column(int, coerce=True),
+            "AREA_NAME": pa.Column(str),
+            "geometry": pa.Column("geometry"),
+        },
+        name="Toronto Wards Source Schema",
+    )
+    schema.validate(gdf, lazy=True)
 
     # save original (and optionally archive) if requested
     if source_save_path is not None:
         save_geo_output(
-            wards["gdf"],
+            gdf,
             path=source_save_path,
             file_name="wards.geojson",
             archive_name=archive_name,
         )
 
     wards_formatted = (
-        wards["gdf"][["AREA_SHORT_CODE", "AREA_NAME", "geometry"]]
+        gdf[["AREA_SHORT_CODE", "AREA_NAME", "geometry"]]
         .assign(
-            ward_full=[
-                f"{x.AREA_NAME} ({x.AREA_SHORT_CODE})"
-                for x in wards["gdf"].itertuples()
-            ]
+            ward_full=[f"{x.AREA_NAME} ({x.AREA_SHORT_CODE})" for x in gdf.itertuples()]
         )
         .rename(
             columns={
