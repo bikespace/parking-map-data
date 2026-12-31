@@ -18280,14 +18280,20 @@
       "type": "Feature",
       "properties": {
         "amenity": "bicycle_parking",
-        "meta_feature_last_updated": "2021-08-03T01:46:00+00:00",
+        "bicycle_parking": "bollard",
+        "capacity": "6",
+        "colour": "silver",
+        "covered": "yes",
+        "indoor": "no",
+        "operator": "City of Toronto",
+        "meta_feature_last_updated": "2026-12-30T19:22:15+00:00",
         "meta_osm_id": "node/8975839253"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.5358874,
-          43.6366194
+          -79.5358684,
+          43.6366364
         ]
       }
     },
@@ -100896,6 +100902,27 @@
         "coordinates": [
           -79.4006119,
           43.6459362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "bollard",
+        "capacity": "12",
+        "colour": "silver",
+        "covered": "no",
+        "indoor": "no",
+        "operator": "City of Toronto",
+        "meta_feature_last_updated": "2026-12-30T19:22:15+00:00",
+        "meta_osm_id": "node/14535421915"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5358574,
+          43.6366107
         ]
       }
     },
