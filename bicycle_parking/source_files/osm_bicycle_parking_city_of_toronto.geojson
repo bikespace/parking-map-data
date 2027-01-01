@@ -95777,7 +95777,8 @@
         "bicycle_parking": "bollard",
         "capacity": "2",
         "colour": "silver",
-        "meta_feature_last_updated": "2026-06-28T19:37:21+00:00",
+        "covered": "no",
+        "meta_feature_last_updated": "2026-12-31T21:08:46+00:00",
         "meta_osm_id": "node/13972977679"
       },
       "geometry": {
@@ -100923,6 +100924,87 @@
         "coordinates": [
           -79.5358574,
           43.6366107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "10",
+        "covered": "no",
+        "fee": "no",
+        "meta_feature_last_updated": "2026-12-31T17:24:41+00:00",
+        "meta_osm_id": "node/14537579290"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.584446,
+          43.6526348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "6",
+        "covered": "no",
+        "fee": "no",
+        "meta_feature_last_updated": "2026-12-31T17:16:47+00:00",
+        "meta_osm_id": "node/14537594113"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5943047,
+          43.6508815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "6",
+        "covered": "no",
+        "fee": "no",
+        "meta_feature_last_updated": "2026-12-31T17:16:47+00:00",
+        "meta_osm_id": "node/14537594114"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5943069,
+          43.6509105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "bollard",
+        "capacity": "6",
+        "colour": "silver",
+        "covered": "no",
+        "indoor": "no",
+        "operator": "City of Toronto",
+        "meta_feature_last_updated": "2027-01-01T07:05:23+00:00",
+        "meta_osm_id": "node/14538824211"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4912971,
+          43.6655579
         ]
       }
     },
